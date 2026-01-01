@@ -1,0 +1,42 @@
+/* Light (300) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-aLt.woff2);
+  font-weight: 300;
+  font-display: swap;
+}
+/* Regular (400) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-bRg.woff2);
+  font-weight: 400;
+  font-display: swap;
+}
+/* Bold (700) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-cBd.woff2);
+  font-weight: 700;
+  font-display: swap;
+}
+/* Extra Bold (800) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-dEb.woff2);
+  font-weight: 800;
+  font-display: swap;
+}
+
+body {
+  font-family: "NanumSquareNeo", sans-serif !important; /* !important를 붙여서 부트스트랩 기본 폰트를 확실히 덮어씌워 */
+  margin: 0;
+  padding: 0;
+}
+
+.hover-zoom {
+  transition: transform 0.3s ease-in-out; /* 0.3초  */
+}
+
+.hover-zoom:hover {
+  transform: scale(1.05); /* 1.05배 */
+}
