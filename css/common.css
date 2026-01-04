@@ -1,0 +1,106 @@
+/* Light (300) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-aLt.woff2);
+  font-weight: 300;
+  font-display: swap;
+}
+/* Regular (400) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-bRg.woff2);
+  font-weight: 400;
+  font-display: swap;
+}
+/* Bold (700) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-cBd.woff2);
+  font-weight: 700;
+  font-display: swap;
+}
+/* Extra Bold (800) */
+@font-face {
+  font-family: "NanumSquareNeo";
+  src: url(https://hangeul.pstatic.net/hangeul_static/webfont/NanumSquareNeo/NanumSquareNeoTTF-dEb.woff2);
+  font-weight: 800;
+  font-display: swap;
+}
+
+body {
+  font-family: "NanumSquareNeo", sans-serif !important; /* !important를 붙여서 부트스트랩 기본 폰트를 확실히 덮어씌워 */
+  margin: 0;
+  padding: 0;
+}
+
+.hover-zoom {
+  transition: transform 0.3s ease-in-out; /* 0.3초  */
+}
+
+.hover-zoom:hover {
+  transform: scale(1.05); /* 1.05배 */
+}
+
+/* 로그인 메뉴 리스트 아이템 호버 효과 */
+.login-menu-item {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.login-menu-item:hover {
+  transform: translateY(-3px); /* 위로 살짝 떠오름 */
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* 그림자 강조 */
+  background-color: #f8f9fa; /* 배경색 살짝 변경 (선택사항) */
+  font-weight: bold; /* 글씨 강조 (선택사항) */
+  z-index: 10; /* 다른 요소보다 위에 보이게 처리 */
+}
+
+.login-menu-item {
+  transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+}
+
+.login-menu-item:hover {
+  transform: translateY(-3px); /* 위로 살짝 떠오름 */
+  box-shadow: 0 0.5rem 1rem rgba(0, 0, 0, 0.15) !important; /* 그림자 강조 */
+  background-color: #f8f9fa; /* 배경색 살짝 변경 (선택사항) */
+  font-weight: bold; /* 글씨 강조 (선택사항) */
+  z-index: 10; /* 다른 요소보다 위에 보이게 처리 */
+}
+
+/* 1. 페이지 로드 시: 부드럽게 위에서 아래로 착지 */
+@keyframes jump-enter {
+  0% {
+    transform: translateY(-10px);
+    opacity: 0;
+  }
+  100% {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* 2. 마우스 호버 시: 가볍게 톡 튀어오름 (찌그러짐 없이) */
+@keyframes jump-hover {
+  0% {
+    transform: translateY(0);
+  }
+  40% {
+    transform: translateY(-6px);
+  } /* 살짝 점프 */
+  100% {
+    transform: translateY(0);
+  } /* 제자리 */
+}
+
+.jump-title {
+  display: inline-block;
+  cursor: pointer;
+  /* 페이지 로드 시 부드럽게 등장 */
+  animation: jump-enter 0.8s ease-out;
+  transition: color 0.3s ease; /* 색상 변화도 부드럽게 */
+}
+
+.jump-title:hover {
+  /* 마우스 올리면 심플하게 한 번 점프 */
+  animation: jump-hover 0.4s ease-in-out;
+  color: #0d6efd; /* 포인트 색상 */
+}

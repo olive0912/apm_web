@@ -1,4 +1,4 @@
-<?php include "./Components/header.php"; ?>
+<?php include "./components/header.php"; ?>
 
 <section class="min-vh-100 d-flex align-items-center bg-light bg-gradient py-5">
     <div class="container">
@@ -44,4 +44,4 @@
     </div>
 </section>
 
-<?php include "./Components/footer.php"; ?>
+<?php include "./components/footer.php"; ?>
