@@ -1,4 +1,4 @@
-<?php include "../components/header.php"; ?>
+<?php include "../../components/header.php"; ?>
 
 <section>
     <div class="container-fluid h-custom">
@@ -49,4 +49,4 @@
     </div>
 </section>
 
-<?php include "../components/footer.php"; ?>
+<?php include "../../components/footer.php"; ?>

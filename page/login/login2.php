@@ -1,4 +1,4 @@
-<?php include "../components/header.php"; ?>
+<?php include "../../components/header.php"; ?>
 
 <section>
     <div class="container-fluid h-custom">
@@ -10,10 +10,10 @@
             </div>
 
             <div class="col-md-8 col-lg-6 col-xl-4 offset-xl-1">
-                <form method="post" action="afterLogin4.php">
+                <form method="post" action="afterLogin2.php">
 
                     <h3 class="text-center mb-5 jump-title">
-                        식별 인증 분리 로그인 (Hash)
+                        식별 인증 분리 로그인
                     </h3>
 
                     <div class="form-outline mb-4">
@@ -39,7 +39,7 @@
                         <button type="submit" class="btn btn-primary btn-lg px-5">로그인</button>
                         <p class="small fw-bold mt-2 pt-1 mb-0">
                             아직 회원이 아니신가요?
-                            <a href="../register/register_hash.php" class="link-danger">회원가입</a>
+                            <a href="../register/register.php" class="link-danger">회원가입</a>
                         </p>
                     </div>
 
@@ -49,4 +49,4 @@
     </div>
 </section>
 
-<?php include "../components/footer.php"; ?>
+<?php include "../../components/footer.php"; ?>

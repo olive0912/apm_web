@@ -1,6 +1,6 @@
 <?php
+include "../../mysql_connect.php";
 session_start();
-include "../mysql_connect.php";
 
 $id = $_POST['id'] ?? '';
 $password = $_POST['password'] ?? '';
@@ -16,7 +16,7 @@ $result = mysqli_query($conn, $sql);
 
 if ($row = mysqli_fetch_assoc($result)) {
     $_SESSION['id'] = $row['username'];
-    header("Location: /index.php");
+    header("Location: ../../index.php");
     exit;
 }
 

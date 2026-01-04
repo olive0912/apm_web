@@ -1,4 +1,4 @@
-<?php include("../mysql_connect.php"); ?>
+<?php include("../../mysql_connect.php"); ?>
 
 
 <?php
@@ -24,7 +24,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         if ($row['password'] == $password) {
             $_SESSION['id'] = $row['id'];
             mysqli_close($conn);
-            header("Location: ../index.php");
+            header("Location: ../../index.php");
             exit;
         } else {
             echo "

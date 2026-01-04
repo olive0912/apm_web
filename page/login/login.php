@@ -1,5 +1,5 @@
 <?php
-include "../components/header.php";
+include "../../components/header.php";
 ?>
 
 <div class="container mt-5 pt-3 py-5">

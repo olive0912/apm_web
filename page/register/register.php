@@ -1,13 +1,13 @@
-<?php include '../components/header.php'; ?>
+<?php include '../../components/header.php'; ?>
 
 <!-- 너비 반응형으로 살짝 넓힘 -->
 <div class="container p-5 rounded border border-primary mt-5" style="max-width: 500px;">
     <div class="mb-4 text-center">
-        <h3 class="fw-bold text-primary jump-title">Hash 회원가입</h3>
+        <h3 class="fw-bold text-primary jump-title">평문 회원가입</h3>
         <p class="text-muted">환영합니다. 회원가입을 진행해주세요!</p>
     </div>
 
-    <form class="row g-3" method="post" action="afterRegister_hash.php">
+    <form class="row g-3" method="post" action="afterRegister.php">
         <!-- 아이디 입력 -->
         <div class="col-12">
             <label for="id" class="form-label fw-bold">아이디 (ID)</label>
@@ -27,7 +27,7 @@
             <input type="text" class="form-control" name="name" id="name" placeholder="홍길동" required>
         </div>
 
-        <!-- 전화번호 입력 -->
+        <!-- 전화번호 입력 (추가됨) -->
         <div class="col-12">
             <label for="phone" class="form-label fw-bold">전화번호 (Phone)</label>
             <input type="tel" class="form-control" name="phone" id="phone" placeholder="010-1234-5678">
@@ -45,4 +45,4 @@
     </form>
 </div>
 
-<?php include '../components/footer.php'; ?>
+<?php include '../../components/footer.php'; ?>

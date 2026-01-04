@@ -1,6 +1,6 @@
 <?php
 
-include("../mysql_connect.php");
+include("../../mysql_connect.php");
 
 session_start();
 
@@ -26,7 +26,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
         if ($row['password'] == $hash_password) {
             $_SESSION['id'] = $row['id'];
             mysqli_close($conn);
-            header("Location: ../index.php");
+            header("Location: ../../index.php");
             exit;
         } else {
             echo "
